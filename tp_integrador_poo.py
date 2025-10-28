@@ -28,15 +28,6 @@ class Book:
 
 
 class Library:
-    """
-    Clase principal: Biblioteca
-
-    Atributos:
-    - name: nombre de la biblioteca
-    - address: dirección (string)
-    - __catalog: diccionario encapsulado {book_id: Book}
-    - loans: lista de tuplas (book_id, borrower, date)
-    """
 
     def __init__(self, name: str, address: str):
         if not name.strip():
